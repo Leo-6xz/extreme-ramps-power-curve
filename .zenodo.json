@@ -1,0 +1,18 @@
+{
+  "title": "Extreme Power Ramps Follow Power-Curve Sensitivity, Not Wind Severity: analysis code",
+  "upload_type": "software",
+  "description": "Code for the paper 'Extreme Power Ramps Follow Power-Curve Sensitivity, Not Wind Severity: Physics-Guided Probabilistic Forecasting, Conformal Calibration, and the Limits of Causal Discovery at Four Renewable Sites' (E. E. Ogar and S. Chaitusaney, submitted to NEXT Energy, manuscript NXENER-D-26-02823). Command-line scripts reproduce every table and figure from the public Hill of Towie, Kelmarsh, Penmanshiel and HKUST archives; no data are redistributed.",
+  "creators": [
+    {"name": "Ogar, Emmanuel Ede", "affiliation": "Chulalongkorn University"},
+    {"name": "Chaitusaney, Surachai", "affiliation": "Chulalongkorn University"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["wind power", "photovoltaic forecasting", "ramp events", "conformal prediction", "causal discovery", "physics-guided machine learning"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.22662930", "relation": "requires", "scheme": "doi", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.16807551", "relation": "requires", "scheme": "doi", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.16807304", "relation": "requires", "scheme": "doi", "resource_type": "dataset"},
+    {"identifier": "10.1016/j.renene.2026.125805", "relation": "references", "scheme": "doi", "resource_type": "publication-article"}
+  ]
+}

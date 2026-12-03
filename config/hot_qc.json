@@ -1,0 +1,77 @@
+{
+  "time_column": "TimeStamp",
+  "step_seconds": 600,
+  "source_timezone": "UTC",
+  "bounds": {
+    "wtc_ActPower_mean": [
+      -1000,
+      2500
+    ],
+    "wtc_ActPower_max": [
+      -1000,
+      2600
+    ],
+    "wtc_ActPower_min": [
+      -1000,
+      2500
+    ],
+    "wtc_PrWindSp_mean": [
+      0,
+      60
+    ],
+    "wtc_SeWindSp_mean": [
+      0,
+      60
+    ],
+    "wtc_AcWindSp_mean": [
+      0,
+      60
+    ],
+    "ActivePower": [
+      -2,
+      55
+    ],
+    "Frequency": [
+      45,
+      55
+    ],
+    "wtc_GenRpm_mean": [
+      0,
+      2000
+    ],
+    "ReActivePower": [
+      -30,
+      30
+    ]
+  },
+  "drop_columns": [
+    "wtc_PriAnemo",
+    "wtc_ActPower_endvalue",
+    "wtc_ActPower_Quality_endvalue",
+    "PowerExport",
+    "PowerImport",
+    "DigitalInputBlock",
+    "WPSStatus"
+  ],
+  "flatline_min_run": 36,
+  "flatline_exempt": [],
+  "spike_k": 12.0,
+  "long_gap_steps": 144,
+  "known_faults": [],
+  "consistency_pairs": [],
+  "resample_grid": null,
+  "circular_columns": [
+    "NacelPos",
+    "YawPos",
+    "ScYawPos",
+    "WindDirection",
+    "Wdir"
+  ],
+  "spike_exempt": [
+    "PitcPos",
+    "PitchRef",
+    "PitcRef",
+    "CosPhi",
+    "PowerFactor"
+  ]
+}

@@ -1,0 +1,66 @@
+# environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# data are not redistributed: download them (see README)
+Dataset/
+*.zip
+*.parquet
+
+# run outputs (regenerate with the commands in README)
+qc_out_*/
+audits/audit_out/
+*_out/
+rev_*/
+a6_*/
+regimes_*/
+ramps_*/
+model_*/
+ablation_*/
+capacity_*/
+transfer_*/
+causal_*/
+figures/
+*.log
+*.bak
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local artefacts, not part of the release
+.git_backup_old/
+checkpoints/
+lightning_logs/
+*.ckpt
+baselines_*/
+features_*/
+audits/audit_*/
+hkust_pipeline/
+*.docx
+*.pdf
+~$*
+
+# private working notes and manuscript tooling
+MANUSCRIPT.md
+MANUSCRIPT_GAP_AUDIT.md
+REVIEWER_ATTACK.md
+HANDOFF.md
+BACKPORT_CHANGES.md
+CLOSE_STEP15.md
+GIT_STEP15.md
+STEP3_TEMPORAL_ALIGNMENT.md
+RESULTS.md
+METHODOLOGY.md
+DATASET_AUDIT.md
+HOT_AUDIT.md
+build.js
+equations.js
+audit_manuscript.py
+diagnostics/regime_check.txt

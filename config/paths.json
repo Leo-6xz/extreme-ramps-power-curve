@@ -1,0 +1,13 @@
+{
+  "root": "Dataset",
+  "hkust_merged": "Dataset/Rooftop PV Dataset_Hong Kong University of Science and Technology/processed_data/Baseline/merged",
+  "hkust_power": "Dataset/Rooftop PV Dataset_Hong Kong University of Science and Technology/processed_data/Baseline/merged/power/power_merged.csv",
+  "hkust_weather": "Dataset/Rooftop PV Dataset_Hong Kong University of Science and Technology/processed_data/Baseline/merged/weather/weather_merged.csv",
+  "hot": "Dataset/Wind SCADA_Hill of Towie Wind Farm",
+  "arena": "Dataset/ARENA Solar Power Ensemble Forecaster Project_Solar Farm Final Dataset",
+  "nasa": "Dataset/NWP and Meteorology_NASA Power",
+  "hkust_raw": "Dataset/Rooftop PV Dataset_Hong Kong University of Science and Technology/raw_data",
+  "hkust_raw_power": "Dataset/Rooftop PV Dataset_Hong Kong University of Science and Technology/raw_data/Raw_Power_download",
+  "hkust_raw_micro": "Dataset/Rooftop PV Dataset_Hong Kong University of Science and Technology/raw_data/Raw_Microclimate_download",
+  "hkust_raw_weather": "Dataset/Rooftop PV Dataset_Hong Kong University of Science and Technology/raw_data/Raw_Weather_download"
+}

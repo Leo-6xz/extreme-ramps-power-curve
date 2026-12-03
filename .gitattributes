@@ -1,0 +1,5 @@
+# The archive is Windows-authored; keep line endings stable across machines.
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf

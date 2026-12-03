@@ -1,0 +1,94 @@
+{
+  "time_column": "DateTime",
+  "step_seconds": 300,
+  "latitude": 22.337,
+  "longitude": 114.263,
+  "source_timezone": "Asia/Hong_Kong",
+  "bounds": {
+    "Production - Power": [
+      0,
+      1500
+    ],
+    "GHI_Wm2": [
+      0,
+      1600
+    ],
+    "Air_Temp_C": [
+      -5,
+      60
+    ],
+    "Pressure_Pa": [
+      50000,
+      110000
+    ],
+    "RH_pct": [
+      0,
+      100
+    ],
+    "WS_ms": [
+      0,
+      90
+    ],
+    "WDir_deg": [
+      0,
+      360
+    ],
+    "Temp_": [
+      0,
+      70
+    ],
+    "Humi_": [
+      0,
+      100
+    ],
+    "RelativeHumidity_pct": [
+      0,
+      100
+    ],
+    "WindSpeed_ms": [
+      0,
+      90
+    ],
+    "WindDirection_deg": [
+      0,
+      360
+    ]
+  },
+  "power_columns": [
+    "Production - Power"
+  ],
+  "night_threshold_deg": null,
+  "flatline_min_run": 60,
+  "flatline_exempt": [],
+  "spike_k": 12.0,
+  "long_gap_steps": 144,
+  "known_faults": [
+    {
+      "columns": [
+        "Optimizer 1.8.1"
+      ],
+      "start": "2024-02-01",
+      "end": "2025-06-07",
+      "reason": "half-output fault; ratio to twin 1.8.2 pinned 0.489-0.513"
+    }
+  ],
+  "consistency_pairs": [
+    [
+      "Optimizer 1.8.1- Production - Power (W)",
+      "Optimizer 1.8.2- Production - Power (W)"
+    ]
+  ],
+  "consistency_window": "7D",
+  "consistency_threshold": 0.8,
+  "resample_grid": "15min",
+  "resample_with_stats": false,
+  "drop_columns": [
+    "TC1_",
+    "TC2_",
+    "TC3_",
+    "TC4_",
+    "Status",
+    "Power_BatVol",
+    "Power_InputVol"
+  ]
+}

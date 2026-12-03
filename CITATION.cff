@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archive and the paper."
+title: "Extreme Power Ramps Follow Power-Curve Sensitivity, Not Wind Severity: analysis code"
+version: 1.0.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/Leo-6xz/extreme-ramps-power-curve"
+authors:
+  - family-names: Ogar
+    given-names: Emmanuel Ede
+    affiliation: "Power System Research Laboratory, Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn University"
+  - family-names: Chaitusaney
+    given-names: Surachai
+    affiliation: "Power System Research Laboratory, Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn University"
+    email: surachai.c@chula.ac.th
+keywords:
+  - wind power
+  - photovoltaic forecasting
+  - ramp events
+  - conformal prediction
+  - causal discovery
+  - physics-guided machine learning
