@@ -4,6 +4,7 @@ title: "Extreme Power Ramps Follow Power-Curve Sensitivity, Not Wind Severity: a
 version: 1.0.0
 date-released: "2026-12-03"
 license: MIT
+doi: 10.5281/zenodo.24780177
 repository-code: "https://github.com/Leo-6xz/extreme-ramps-power-curve"
 authors:
   - family-names: Ogar

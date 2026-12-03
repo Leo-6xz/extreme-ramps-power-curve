@@ -4,7 +4,7 @@ Code for the paper
 
 > E. E. Ogar and S. Chaitusaney, "Extreme Power Ramps Follow Power-Curve Sensitivity, Not Wind Severity: Physics-Guided Probabilistic Forecasting, Conformal Calibration, and the Limits of Causal Discovery at Four Renewable Sites," submitted to *NEXT Energy* (manuscript NXENER-D-26-02823).
 
-[![DOI](https://zenodo.org/badge/DOI/{{ZENODO_DOI}}.svg)](https://doi.org/{{ZENODO_DOI}})
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24780177.svg)](https://doi.org/10.5281/zenodo.24780177)
 
 Every number in the paper is produced by a command-line script in this repository from the public archives listed below. No data are redistributed here; the scripts download nothing and read the archives from a local folder.
 
